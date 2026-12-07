@@ -23,5 +23,5 @@ system_prompt = "# Vendor Scoring\n\nYou are helping an enterprise architect sco
 
 [metadata]
 source = "plugins/arckit-claude/agents/arckit-score.md"
-version = "6.26.2"
+version = "6.26.3"
 tags = ["arckit", "arckit-score"]
